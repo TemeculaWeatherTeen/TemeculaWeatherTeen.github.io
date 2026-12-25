@@ -1,4 +1,235 @@
-<DOCTYPE! HTML>
-  <head>
-    <title>Temecula Weather Teen</title>
-  </head>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Temecula Weather Teen</title>
+  <meta name="description" content="Temecula Weather Teen, a storm chaser in Southern California.">
+
+  <link rel="canonical" href="https://temeculaweatherteen.com/">
+  <link rel="icon" href="favicon.png">
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: #101318;
+      color: #e8e9ec;
+      font-family: Arial;
+    }
+
+    header {
+      padding: 22px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-size: 20px;
+      font-weight: 800;
+      letter-spacing: 1px;
+    }
+
+    .logo span {
+      color: #9299a5;
+    }
+
+    nav a {
+      color: #bfc3cb;
+      text-decoration: none;
+      margin-left: 24px;
+      font-size: 14px;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: white;
+    }
+
+    .hero {
+      min-height: 570px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 60px 20px;
+      background:
+        radial-gradient(ellipse at center, #252c38 0%, #101318 70%);
+    }
+
+    .tag {
+      color: #9da5b2;
+      font-size: 12px;
+      font-weight: bold;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      margin-bottom: 20px;
+    }
+
+    h1 {
+      font-size: clamp(38px, 7vw, 72px);
+      margin: 0;
+      font-weight: 900;
+      letter-spacing: -2px;
+    }
+
+    h1 span {
+      color: #aeb5c0;
+    }
+
+    .hero p {
+      max-width: 600px;
+      color: #a7adb8;
+      font-size: 17px;
+      line-height: 1.7;
+      margin-top: 22px;
+    }
+
+    .button {
+      display: inline-block;
+      margin-top: 25px;
+      padding: 13px 25px;
+      border: 1px solid #8993a1;
+      border-radius: 5px;
+      color: #e8e9ec;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.2s;
+    }
+
+    .button:hover {
+      background: #dce1e9;
+      color: #101318;
+    }
+
+    section {
+      padding: 65px 8%;
+    }
+
+    .section-title {
+      font-size: 25px;
+      font-weight: 800;
+      margin-bottom: 12px;
+    }
+
+    .section-description {
+      color: #9299a5;
+      line-height: 1.6;
+      margin-bottom: 30px;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 18px;
+    }
+
+    .card {
+      background: #191e26;
+      border: 1px solid #2c323d;
+      border-radius: 7px;
+      padding: 25px;
+    }
+
+    .card h3 {
+      margin-top: 0;
+      font-size: 17px;
+    }
+
+    .card p {
+      color: #9da5b2;
+      font-size: 14px;
+      line-height: 1.7;
+    }
+
+    footer {
+      border-top: 1px solid #292e37;
+      padding: 25px 8%;
+      text-align: center;
+      color: #737c89;
+      font-size: 13px;
+    }
+
+    @media (max-width: 600px) {
+      header {
+        flex-direction: column;
+        gap: 18px;
+      }
+
+      nav a {
+        margin: 0 9px;
+      }
+
+      .hero {
+        min-height: 480px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="logo">TEMECULA <span>WEATHER TEEN</span></div>
+  </header>
+
+  <main>
+    <div class="hero">
+      <div class="tag">Storm Chaser</div>
+
+      <h1>TEMECULA WEATHER TEEN</h1>
+
+      <p>
+        Exploring the atmosphere through weather forecasting,
+        storm observations, atmospheric science, and technology.
+        Focused on Temecula and Southern California.
+      </p>
+
+      <a class="button" href="#about">Explore the Project</a>
+    </div>
+
+    <section id="about">
+      <div class="section-title">About</div>
+      <p class="section-description">
+        Temecula Weather Teen is an independent weather and atmospheric
+        science project focused on understanding weather across Southern
+        California.
+      </p>
+
+      <div class="cards">
+        <div class="card">
+          <h3>Weather Forecasting</h3>
+          <p>
+            Exploring numerical weather prediction, forecast models,
+            atmospheric conditions, and severe weather potential.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>Storm Observations</h3>
+          <p>
+            Documenting thunderstorms, precipitation, atmospheric
+            conditions, and interesting weather events.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>Atmospheric Science</h3>
+          <p>
+            Studying atmospheric dynamics, radar meteorology,
+            thermodynamics, and weather analysis.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+</body>
+</html>
