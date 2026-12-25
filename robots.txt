@@ -1,0 +1,5 @@
+
+User-agent: *
+Allow: /
+
+Sitemap: https://temeculaweatherteen.com/sitemap.xml
